@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Atlas — a cartographer's maze</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e2230'/%3E%3Cpath d='M16 4l3.2 8.8L28 16l-8.8 3.2L16 28l-3.2-8.8L4 16l8.8-3.2z' fill='%23ffd98a'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #07131c;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1280 / 800));
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    box-shadow: 0 18px 70px rgba(0,0,0,0.65);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"
+  aria-label="The Lantern Atlas: explore a lantern-lit hedge maze, find the brass key, open the gate, and reach the exit beacon while your atlas map fills in."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
